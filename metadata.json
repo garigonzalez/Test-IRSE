@@ -1,0 +1,6 @@
+{
+  "name": "IRSE Informática",
+  "description": "Aplicación móvil oficial de soporte técnico e informática de IRSE Araba para gestionar recursos e información educativa/tecnológica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
